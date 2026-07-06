@@ -1,0 +1,52 @@
+body {
+    background: #de4aff;
+    background: linear-gradient(90deg,rgba(222, 74, 255, 1) 0%, rgba(188, 105, 207, 1) 50%, rgba(227, 227, 227, 1) 100%);
+}
+.Main-Container {
+    background: white;
+    width: 560px;
+    height: 80vh;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+.head-section {
+    background: #761c8a;
+    color: white;
+    padding:15px;
+}
+.head-section h2
+{
+    margin:5px;
+}
+/* Chat area */
+.chat-section {
+    flex: 1; /* Takes remaining height */
+    padding: 15px;
+    overflow-y: auto; /* Scroll when messages overflow */
+}
+.input-section {
+    background: #761c8a;
+    margin-top: auto;
+}
+input[type="text"]
+{
+    border:1px solid black;
+    padding:12px;
+    width:250px;
+    margin:15px;
+    margin-left:11em;
+    outline:none;
+    border-radius:12px;
+}
+button[type="submit"]
+{
+    background:transparent;
+    outline:none;
+    border:none;
+    color:white;
+    font-size:25px;
+    margin-left:26px;
+}
