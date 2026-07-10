@@ -10,14 +10,14 @@
         <!--Picture for exit here-->
     </div>
 
-    <div class="chat-section">
+    <div class="chat-section" id="chats">
         <!-- Chat messages go here -->
     </div>
 
     <div class="input-section"> 
-        <form action="/" method="post">
-            <input type="text" name="name" placeholder="Type..."/>
-            <button type="submit">➤</button>
-            </form>
+      
+            <input type="text" id="message" placeholder="Type..." maxlength="71"/>
+            <button type="submit" onclick="SendMessage()">➤</button>
+           
     </div>
 </div>

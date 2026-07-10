@@ -50,3 +50,22 @@ button[type="submit"]
     font-size:25px;
     margin-left:26px;
 }
+.chat-section
+{
+ align-items:end;
+ display:flex;
+ justify-content:end;
+}
+.userChats {
+    background: lavender;
+    color: black;
+    font-family: Arial;
+    font-weight: 600;
+    padding: 15px;
+    display: inline-block;
+    max-width: 70%;
+    width: fit-content;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    border-radius: 10px;
+}
